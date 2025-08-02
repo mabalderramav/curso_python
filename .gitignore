@@ -1,0 +1,40 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE-specific files
+### PyCharm
+.idea/
+### VS Code
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+### macOS
+.DS_Store
+### Windows
+Thumbs.db
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Custom configuration files
